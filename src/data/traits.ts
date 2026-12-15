@@ -1,0 +1,118 @@
+import { PosGroup, TraitDef, TraitId } from '../types/game';
+
+export const TRAITS: Record<TraitId, TraitDef> = {
+  CLUTCH_FINISHER: {
+    id: 'CLUTCH_FINISHER',
+    name: '클러치 골잡이',
+    shortTag: '클러치',
+    color: '#f97316',
+    zones: ['ATK', 'MID'],
+    description: '후반 70분 이후 1골 차 이하 승부처에서 결정력이 폭발합니다.',
+    effectText: '70분 이후 동점/1골 차 상황 득점 확률 +10%p',
+  },
+  IRON_LUNGS: {
+    id: 'IRON_LUNGS',
+    name: '지치지 않는 심장',
+    shortTag: '강철체력',
+    color: '#10b981',
+    zones: ['DEF', 'MID', 'ATK'],
+    description: '전후반 내내 왕성한 활동량으로 체력 저하 없이 뜁니다.',
+    effectText: '경기 중 체력 소모량 35% 감소',
+  },
+  BIG_MATCH: {
+    id: 'BIG_MATCH',
+    name: '빅매치 승부사',
+    shortTag: '빅매치',
+    color: '#eab308',
+    zones: ['GK', 'DEF', 'MID', 'ATK'],
+    description: '컵 토너먼트와 시즌 막판 순위 결정전에서 평소 이상의 실력을 발휘합니다.',
+    effectText: '컵 대회 및 리그 15R 이후 적용 OVR +3',
+  },
+  SET_PIECE_MASTER: {
+    id: 'SET_PIECE_MASTER',
+    name: '데드볼 스페셜리스트',
+    shortTag: '세트피스',
+    color: '#38bdf8',
+    zones: ['MID', 'ATK', 'DEF'],
+    description: '코너킥과 프리킥에서 날카로운 킥으로 결정적 찬스를 만들어냅니다.',
+    effectText: '찬스 창출 비중 및 도움 가중치 상승 · 득점 기대치 +4%p',
+  },
+  SUPER_SUB: {
+    id: 'SUPER_SUB',
+    name: '게임 체인저 조커',
+    shortTag: '조커',
+    color: '#ec4899',
+    zones: ['ATK', 'MID'],
+    description: '후반 교체 투입 시 지친 상대 수비를 뚫고 경기 흐름을 뒤집습니다.',
+    effectText: '교체 투입 시 적용 OVR +4 · 마무리 슈팅 비중 대폭 증가',
+  },
+  CAPTAIN_AURA: {
+    id: 'CAPTAIN_AURA',
+    name: '캡틴 리더십',
+    shortTag: '리더',
+    color: '#f59e0b',
+    zones: ['GK', 'DEF', 'MID', 'ATK'],
+    description: '선발 출전 시 팀 전체의 중원 집중력과 수비 조직력을 끌어올립니다.',
+    effectText: '선발 출전 시 팀 중원·수비 파워 안정도 상승',
+  },
+  SKILL_SURGE: {
+    id: 'SKILL_SURGE',
+    name: '스킬 발동 가속',
+    shortTag: '스킬가속',
+    color: '#a855f7',
+    zones: ['GK', 'DEF', 'MID', 'ATK'],
+    description: '경기 중 자신의 고유 스킬을 평소보다 더 자주 꺼내 듭니다.',
+    effectText: '고유 스킬 발동 확률 +7%p',
+  },
+  COUNTER_PROOF: {
+    id: 'COUNTER_PROOF',
+    name: '상성 무력화',
+    shortTag: '역상성억제',
+    color: '#06b6d4',
+    zones: ['ATK', 'MID'],
+    description: '상대 수비/골키퍼의 카운터 스킬 견제를 유연하게 피해 갑니다.',
+    effectText: '상대 스킬 카운터 성공률 -14%p 감소',
+  },
+  PENALTY_WALL: {
+    id: 'PENALTY_WALL',
+    name: '승부차기 강심장',
+    shortTag: 'PK장인',
+    color: '#8b5cf6',
+    zones: ['GK', 'ATK', 'MID', 'DEF'],
+    description: '컵 대회 승부차기에서 압도적인 침착함으로 승리를 이끕니다.',
+    effectText: '승부차기 득점/선방 성공률 대폭 상승',
+  },
+  CLEAN_SHEET_HUNTER: {
+    id: 'CLEAN_SHEET_HUNTER',
+    name: '리드 잠그기 수호자',
+    shortTag: '잠그기',
+    color: '#22c55e',
+    zones: ['GK', 'DEF'],
+    description: '팀이 리드하고 있을 때 상대의 막판 추격 슈팅을 틀어막습니다.',
+    effectText: '리드 상황에서 상대 유효슈팅 저지율 +6%p',
+  },
+  QUICK_TRANSITION: {
+    id: 'QUICK_TRANSITION',
+    name: '광속 공수 전환',
+    shortTag: '역습가속',
+    color: '#14b8a6',
+    zones: ['DEF', 'MID', 'ATK'],
+    description: '볼을 빼앗자마자 빠른 전환 패스로 역습 기회를 열어줍니다.',
+    effectText: '팀 공격 전개 점유 및 속공 찬스 빈도 증가',
+  },
+  PLAYOFF_ACE: {
+    id: 'PLAYOFF_ACE',
+    name: '우승 청부사',
+    shortTag: '막판에이스',
+    color: '#fbbf24',
+    zones: ['GK', 'DEF', 'MID', 'ATK'],
+    description: '시즌 13라운드 이후 막판 스퍼트 구간에서 꾸준히 높은 퍼포먼스를 냅니다.',
+    effectText: '리그 13R 이후 전 경기 적용 OVR +2',
+  },
+};
+
+export const TRAIT_LIST: TraitDef[] = Object.values(TRAITS);
+
+export function getRecommendedTraitsForPos(group: PosGroup): TraitDef[] {
+  return TRAIT_LIST.filter((t) => t.zones.includes(group));
+}
